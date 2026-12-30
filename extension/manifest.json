@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "タブ画像・動画セーバー",
+  "version": "1.1.0",
+  "description": "選んだタブの画像と動画（img / video タグ）を、指定したフォルダにまとめて保存します。",
+  "minimum_chrome_version": "122",
+  "permissions": ["tabs", "scripting", "declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "タブの画像・動画を保存" }
+}
